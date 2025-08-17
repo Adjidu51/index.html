@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dragon Block Rebirth - Configuration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: #111;
+      color: #f5f5f5;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0 20px;
+    }
+    header {
+      background: linear-gradient(to right, #6e00ff, #c800ff);
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 3em;
+      color: #fff;
+    }
+    h2 {
+      color: #ffcc00;
+      border-bottom: 2px solid #ffcc00;
+      margin-top: 40px;
+    }
+    .bloc {
+      margin: 10px 0;
+      padding: 10px;
+      background-color: #222;
+      border-left: 5px solid #ffcc00;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    label {
+      margin: 0 10px;
+    }
+    .submit-btn {
+      margin: 40px auto;
+      display: block;
+      padding: 10px 20px;
+      font-size: 1.2em;
+      background-color: #ffcc00;
+      color: #000;
+      border: none;
+      cursor: pointer;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid #333;
+      color: #777;
+    }
+    a {
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dragon Block Rebirth</h1>
+    <p>Formulaire de configuration de contenu pour le serveur</p>
+  </header>
+
+  <form action="https://formspree.io/f/mjkodoww" method="POST">
+
+    <h2>⚔️ Factions Disponibles</h2>
+    <div class="bloc">
+      <span>Z-Fighters : Ultra Instinct, bonus vitesse & défense</span>
+      <span>
+        <label><input type="radio" name="Z-Fighters" value="Oui"> Oui</label>
+        <label><input type="radio" name="Z-Fighters" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Freezer Force : Golden + Black Form, bonus KI</span>
+      <span>
+        <label><input type="radio" name="Freezer Force" value="Oui"> Oui</label>
+        <label><input type="radio" name="Freezer Force" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Patrouille Temporelle : Techniques temporelles</span>
+      <span>
+        <label><input type="radio" name="Patrouille Temporelle" value="Oui"> Oui</label>
+        <label><input type="radio" name="Patrouille Temporelle" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Dieux de la Destruction : Hakai + forme divine</span>
+      <span>
+        <label><input type="radio" name="Dieux de la Destruction" value="Oui"> Oui</label>
+        <label><input type="radio" name="Dieux de la Destruction" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Clan de Moro : Absorption d’énergie + Forme Démon</span>
+      <span>
+        <label><input type="radio" name="Clan de Moro" value="Oui"> Oui</label>
+        <label><input type="radio" name="Clan de Moro" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <h2>🔥 Transformations</h2>
+
+    <div class="bloc">
+      <span>Saiyans : SSJ → Blue Evo → UI</span>
+      <span>
+        <label><input type="radio" name="Transformations Saiyans" value="Oui"> Oui</label>
+        <label><input type="radio" name="Transformations Saiyans" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Freezer Race : Golden, Black Form</span>
+      <span>
+        <label><input type="radio" name="Freezer Race" value="Oui"> Oui</label>
+        <label><input type="radio" name="Freezer Race" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Namek : Fusion, Mystic, Géant</span>
+      <span>
+        <label><input type="radio" name="Namek Transformations" value="Oui"> Oui</label>
+        <label><input type="radio" name="Namek Transformations" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Humains : Kaioken → Beast Gohan</span>
+      <span>
+        <label><input type="radio" name="Transformations Humains" value="Oui"> Oui</label>
+        <label><input type="radio" name="Transformations Humains" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Transformations custom : Hakai Form, UI sign, etc.</span>
+      <span>
+        <label><input type="radio" name="Transformations Custom" value="Oui"> Oui</label>
+        <label><input type="radio" name="Transformations Custom" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <h2>📜 Sagas et Quêtes</h2>
+
+    <div class="bloc">
+      <span>Sagas classiques (Saiyan à Zamasu)</span>
+      <span>
+        <label><input type="radio" name="Sagas Classiques" value="Oui"> Oui</label>
+        <label><input type="radio" name="Sagas Classiques" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Sagas modernes (Moro, Granola, Freezer Black)</span>
+      <span>
+        <label><input type="radio" name="Sagas Modernes" value="Oui"> Oui</label>
+        <label><input type="radio" name="Sagas Modernes" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Quêtes secondaires / entraînements personnalisés</span>
+      <span>
+        <label><input type="radio" name="Quêtes Secondaires" value="Oui"> Oui</label>
+        <label><input type="radio" name="Quêtes Secondaires" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Système de progression RPG avec stats</span>
+      <span>
+        <label><input type="radio" name="Progression RPG" value="Oui"> Oui</label>
+        <label><input type="radio" name="Progression RPG" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <h2>👹 Boss Légendaires</h2>
+
+    <div class="bloc">
+      <span>Moro</span>
+      <span>
+        <label><input type="radio" name="Boss Moro" value="Oui"> Oui</label>
+        <label><input type="radio" name="Boss Moro" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Granola</span>
+      <span>
+        <label><input type="radio" name="Boss Granola" value="Oui"> Oui</label>
+        <label><input type="radio" name="Boss Granola" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Gas</span>
+      <span>
+        <label><input type="radio" name="Boss Gas" value="Oui"> Oui</label>
+        <label><input type="radio" name="Boss Gas" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Zamasu Fusionné</span>
+      <span>
+        <label><input type="radio" name="Boss Zamasu" value="Oui"> Oui</label>
+        <label><input type="radio" name="Boss Zamasu" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Freezer Black</span>
+      <span>
+        <label><input type="radio" name="Boss Freezer Black" value="Oui"> Oui</label>
+        <label><input type="radio" name="Boss Freezer Black" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <h2>🏆 Tournois</h2>
+
+    <div class="bloc">
+      <span>Tournoi local</span>
+      <span>
+        <label><input type="radio" name="Tournoi Local" value="Oui"> Oui</label>
+        <label><input type="radio" name="Tournoi Local" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Tournoi inter-univers</span>
+      <span>
+        <label><input type="radio" name="Tournoi Inter-Univers" value="Oui"> Oui</label>
+        <label><input type="radio" name="Tournoi Inter-Univers" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <div class="bloc">
+      <span>Arène du Vide (PvP massif)</span>
+      <span>
+        <label><input type="radio" name="Arène du Vide" value="Oui"> Oui</label>
+        <label><input type="radio" name="Arène du Vide" value="Non"> Non</label>
+      </span>
+    </div>
+
+    <button type="submit" class="submit-btn">Envoyer</button>
+  </form>
+
+  <footer>
+    <p>Dragon Block Rebirth © 2025 - Formulaire envoyé à <a href="mailto:adjidu53@gmail.com">adjidu53@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
